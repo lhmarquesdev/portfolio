@@ -2,7 +2,7 @@
 
 Página única que apresenta o meu trabalho: os sistemas pelos quais respondo, como eu trabalho, o fluxo de deploy, os containers, a organização no GitHub, a trajetória e os certificados.
 
-Publicado em https://portfolio-gamma-eight-31.vercel.app
+Publicado em https://www.lhmarquesdev.com.br
 
 ## Como é feito
 
