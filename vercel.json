@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/projects",
+      "destination": "/#sistemas",
+      "permanent": false
+    },
+    {
+      "source": "/projects/:slug",
+      "destination": "/#sistemas",
+      "permanent": false
+    },
+    {
+      "source": "/certificados",
+      "destination": "/#certificados",
+      "permanent": false
+    }
+  ]
+}
